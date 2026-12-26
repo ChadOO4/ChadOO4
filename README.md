@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Chaudhry Farhan Ahmed (Chad) 👋
 
-<!--
-**ChadOO4/ChadOO4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineering student and founder of [HandyRoutes](https://handyroutes.co.uk), Pursuing Robotics and Computer vision for further research ).
+Humanoid and advanced robotics 
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building HandyRoutes' own booking platform with ASP.NET Core, MySQL and Stripe
+- Planning a community support feature so people can contribute to local/international HandyRoutes projects in World
+
+## Tech I use
+
+C# · ASP.NET Core · Entity Framework · MySQL · Docker · HTML · CSS · JavaScript · Git
+
+## Find me
+
+- [LinkedIn](https://www.linkedin.com/in/chaudhryfarhanahmed)
+- [HandyRoutes](https://handyroutes.co.uk)
+- [Blog](http://chaudhryfarhanahmed.com)
